@@ -1,5 +1,6 @@
 alumnos={}
 
+
 while True:
     print("----menu----")
     print("""
@@ -16,6 +17,8 @@ while True:
             break
         except ValueError:
             print("debe ingresar un numero de las opciones validas!!!!")
+    if op ==1:
+        print("")
             
         
 
